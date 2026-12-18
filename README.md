@@ -60,6 +60,7 @@
 - [ElevenLabs](https://elevenlabs.io) - AI voice-overs.
 - [HeyGen](https://www.heygen.com) - AI avatar videos.
 - [Otter](https://otter.ai) - Meeting notes and transcription.
+- [SpokesX](https://www.spokesx.com) - AI spokesperson video workspace for product demos and marketing, with free browser planning tools (Paid).
 
 ## Business Tools
 - [Notion](https://www.notion.com) - Notes, docs and project tracking with AI.
