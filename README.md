@@ -63,6 +63,7 @@
 
 ## Business Tools
 - [Notion](https://www.notion.com) - Notes, docs and project tracking with AI.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Airtable](https://www.airtable.com) - Spreadsheet-database for business data.
 - [Tally](https://tally.so) - Free forms and surveys.
 - [Grammarly](https://www.grammarly.com) - Writing checks for emails and content.
