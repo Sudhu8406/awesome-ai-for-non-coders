@@ -60,6 +60,7 @@
 - [ElevenLabs](https://elevenlabs.io) - AI voice-overs.
 - [HeyGen](https://www.heygen.com) - AI avatar videos.
 - [Otter](https://otter.ai) - Meeting notes and transcription.
+- [LobbyClip](https://www.lobbyclip.com/) - Create short duo videos from two photos of friends, couples or pets (Paid).
 
 ## Business Tools
 - [Notion](https://www.notion.com) - Notes, docs and project tracking with AI.
