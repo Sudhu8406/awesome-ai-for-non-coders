@@ -23,6 +23,7 @@
 - [Perplexity](https://www.perplexity.ai) - AI search with sources.
 - [Microsoft Copilot](https://copilot.microsoft.com) - AI assistant built into Microsoft tools.
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com) - One memory for all your AI chats in Claude, ChatGPT and Gemini, logged automatically and kept in your own cloud storage.
+- [Seb AI](https://sebaioffical.lovable.app) - Pushing the AI frontier. Free AI chat, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, plus Seb AI Studio.
 
 ## Build Apps Without Code
 - [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) - Describe what you want; Claude builds and edits the project.
